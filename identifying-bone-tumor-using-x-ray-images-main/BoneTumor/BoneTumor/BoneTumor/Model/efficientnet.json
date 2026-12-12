@@ -1,7 +1,7 @@
 {
   "class_name": "Functional",
   "config": {
-    "name": "model_1",
+    "name": "model_4",
     "trainable": true,
     "layers": [
       {
@@ -17,11 +17,11 @@
           "dtype": "float32",
           "sparse": false,
           "ragged": false,
-          "name": "input_4",
+          "name": "input_10",
           "optional": false
         },
         "registered_name": null,
-        "name": "input_4",
+        "name": "input_10",
         "inbound_nodes": []
       },
       {
@@ -44,18 +44,18 @@
                 "dtype": "float32",
                 "sparse": false,
                 "ragged": false,
-                "name": "input_3",
+                "name": "input_9",
                 "optional": false
               },
               "registered_name": null,
-              "name": "input_3",
+              "name": "input_9",
               "inbound_nodes": []
             },
             {
               "module": "keras.layers",
               "class_name": "Rescaling",
               "config": {
-                "name": "rescaling",
+                "name": "rescaling_3",
                 "trainable": false,
                 "dtype": "float32",
                 "scale": 0.00392156862745098,
@@ -70,11 +70,11 @@
                   3
                 ]
               },
-              "name": "rescaling",
+              "name": "rescaling_3",
               "inbound_nodes": [
                 [
                   [
-                    "input_3",
+                    "input_9",
                     0,
                     0,
                     {}
@@ -86,7 +86,7 @@
               "module": "keras.layers",
               "class_name": "Normalization",
               "config": {
-                "name": "normalization",
+                "name": "normalization_3",
                 "trainable": false,
                 "dtype": "float32",
                 "axis": [
@@ -105,11 +105,11 @@
                   3
                 ]
               },
-              "name": "normalization",
+              "name": "normalization_3",
               "inbound_nodes": [
                 [
                   [
-                    "rescaling",
+                    "rescaling_3",
                     0,
                     0,
                     {}
@@ -121,7 +121,7 @@
               "module": "tf_keras.src.layers.core.tf_op_layer",
               "class_name": "TFOpLambda",
               "config": {
-                "name": "tf.math.multiply",
+                "name": "tf.math.multiply_3",
                 "trainable": false,
                 "dtype": "float32",
                 "function": "math.multiply"
@@ -135,10 +135,10 @@
                   3
                 ]
               },
-              "name": "tf.math.multiply",
+              "name": "tf.math.multiply_3",
               "inbound_nodes": [
                 [
-                  "normalization",
+                  "normalization_3",
                   0,
                   0,
                   {
@@ -189,7 +189,7 @@
               "inbound_nodes": [
                 [
                   [
-                    "tf.math.multiply",
+                    "tf.math.multiply_3",
                     0,
                     0,
                     {}
@@ -12522,7 +12522,7 @@
           ],
           "input_layers": [
             [
-              "input_3",
+              "input_9",
               0,
               0
             ]
@@ -12548,7 +12548,7 @@
         "inbound_nodes": [
           [
             [
-              "input_4",
+              "input_10",
               0,
               0,
               {}
@@ -12560,7 +12560,7 @@
         "module": "keras.layers",
         "class_name": "Dense",
         "config": {
-          "name": "dense_2",
+          "name": "dense_8",
           "trainable": true,
           "dtype": "float32",
           "units": 256,
@@ -12593,7 +12593,7 @@
             1280
           ]
         },
-        "name": "dense_2",
+        "name": "dense_8",
         "inbound_nodes": [
           [
             [
@@ -12609,7 +12609,7 @@
         "module": "keras.layers",
         "class_name": "Dense",
         "config": {
-          "name": "dense_3",
+          "name": "dense_9",
           "trainable": true,
           "dtype": "float32",
           "units": 2,
@@ -12642,11 +12642,11 @@
             256
           ]
         },
-        "name": "dense_3",
+        "name": "dense_9",
         "inbound_nodes": [
           [
             [
-              "dense_2",
+              "dense_8",
               0,
               0,
               {}
@@ -12657,14 +12657,14 @@
     ],
     "input_layers": [
       [
-        "input_4",
+        "input_10",
         0,
         0
       ]
     ],
     "output_layers": [
       [
-        "dense_3",
+        "dense_9",
         0,
         0
       ]
