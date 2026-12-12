@@ -1,0 +1,6 @@
+tensorflow==2.22.0
+tf-keras==2.22.0
+opencv-python==5.1.0.95
+scikit-learn==1.10.0
+imutils==0.5.4
+matplotlib==3.11.2
